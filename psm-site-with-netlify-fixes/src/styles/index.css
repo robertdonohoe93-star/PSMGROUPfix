@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #e81828;
+  --surface: #111111;
+  --border: #1f2937;
+}
